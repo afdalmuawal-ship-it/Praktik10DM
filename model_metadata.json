@@ -1,0 +1,27 @@
+{
+    "project_name": "California Housing Price Prediction",
+    "model_name": "Random Forest",
+    "problem_type": "Regression",
+    "target": "median_house_value",
+    "target_unit": "USD",
+    "features": [
+        "longitude",
+        "latitude",
+        "housing_median_age",
+        "total_rooms",
+        "total_bedrooms",
+        "population",
+        "households",
+        "median_income",
+        "ocean_proximity"
+    ],
+    "evaluation": {
+        "CV_RMSE": 50330.6251141596,
+        "CV_MAE": 33145.14594113372,
+        "CV_R2": 0.810462211126095,
+        "Test_MAE": 31959.773580426358,
+        "Test_MSE": 2414314890.609751,
+        "Test_RMSE": 49135.678387600914,
+        "Test_R2": 0.8157586730021691
+    }
+}
