@@ -435,16 +435,16 @@ elif menu == "Prediksi Harga Rumah":
             if total_bedrooms > total_rooms:
 
                 errors.append(
-                    "Total Bedrooms tidak boleh lebih "
-                    "besar dari Total Rooms."
+                    "Total Kamar tidak boleh lebih "
+                    "besar dari Total Ruangan."
                 )
 
             # Validasi jumlah penduduk
             if population < households:
 
                 errors.append(
-                    "Population sebaiknya tidak lebih "
-                    "kecil dari jumlah Households."
+                    "Jumlah Penduduk sebaiknya tidak lebih "
+                    "kecil dari jumlah rumah tangga."
                 )
 
             # Validasi angka
